@@ -18,6 +18,8 @@ return Application::configure(basePath: dirname(__DIR__))
         }
     )
     ->withMiddleware(function (Middleware $middleware) {
+        // Instabox terminates HTTPS and forwards the original host to Docker.
+        $middleware->trustProxies(at: ['172.20.0.1']);
         $middleware->alias([
             'check.device.limit' => \App\Http\Middleware\CheckDeviceLimit::class,
             'logout.device' => \App\Http\Middleware\LogoutDevice::class]);

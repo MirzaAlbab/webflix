@@ -41,6 +41,10 @@ php artisan serve
 
 Open the URL printed by Artisan. For ongoing frontend development, run `npm run dev` in another terminal.
 
+## Docker deployment on this instabox
+
+`Dockerfile.deploy` is the PHP/Apache image used for the cloud preview. Build it with the local Compose file at `/data/projects/webflix-deploy/compose.yaml`; that file and its `.env`, SQLite database, and writable storage live outside this repository. Set `APP_KEY`, `APP_URL`, and the `DB_*` values in the runtime `.env` (never commit it). The app expects the Docker bridge gateway at `172.20.0.1` to supply `X-Forwarded-Host` and `X-Forwarded-Proto` for HTTPS asset URLs. If the Compose network is recreated with a different gateway, update the trusted proxy address in `bootstrap/app.php` before deploying.
+
 ## Development and checks
 
 ```bash
