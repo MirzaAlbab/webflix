@@ -119,4 +119,4 @@ The localhost demo is not production hosting. Actual streaming services should i
 
 ## Credits and license
 
-The existing templates and assets retain Codeflix/CODEPOLITAN branding. Laravel, Fortify, Bootstrap, Swiper, Midtrans, and other dependencies retain their own licenses. The new demo catalog is fictional. No root project `LICENSE` file is included; contact the repository owner about application-code reuse.
+Original project code is available under the [MIT License](LICENSE). The existing templates and assets retain Codeflix/CODEPOLITAN branding. Laravel, Fortify, Bootstrap, Swiper, Midtrans, and other dependencies retain their own licenses. The new demo catalog is fictional.
